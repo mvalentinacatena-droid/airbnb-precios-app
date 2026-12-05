@@ -1,0 +1,76 @@
+flavors:
+  python_function:
+    code: code
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.18
+  sklearn:
+    code: code
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.6.1
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.18.0
+model_id: null
+model_size_bytes: 3250144
+model_uuid: dba8850945124faba8c7f3b2c8ca8e9b
+prompts: null
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "long", "name": "hosts_time_as_user_years", "required": true},
+    {"type": "long", "name": "hosts_time_as_user_months", "required": true}, {"type":
+    "long", "name": "hosts_time_as_host_years", "required": true}, {"type": "long",
+    "name": "hosts_time_as_host_months", "required": true}, {"type": "long", "name":
+    "host_listings_count", "required": true}, {"type": "double", "name": "latitude",
+    "required": true}, {"type": "double", "name": "longitude", "required": true},
+    {"type": "long", "name": "accommodates", "required": true}, {"type": "double",
+    "name": "bedrooms", "required": false}, {"type": "double", "name": "beds", "required":
+    false}, {"type": "double", "name": "minimum_nights", "required": true}, {"type":
+    "double", "name": "maximum_nights", "required": true}, {"type": "double", "name":
+    "minimum_minimum_nights", "required": true}, {"type": "double", "name": "maximum_minimum_nights",
+    "required": true}, {"type": "double", "name": "maximum_maximum_nights", "required":
+    true}, {"type": "double", "name": "minimum_nights_avg_ntm", "required": true},
+    {"type": "double", "name": "maximum_nights_avg_ntm", "required": true}, {"type":
+    "long", "name": "availability_30", "required": true}, {"type": "long", "name":
+    "availability_60", "required": true}, {"type": "long", "name": "availability_90",
+    "required": true}, {"type": "long", "name": "availability_365", "required": true},
+    {"type": "long", "name": "number_of_reviews", "required": true}, {"type": "long",
+    "name": "number_of_reviews_ltm", "required": true}, {"type": "long", "name": "number_of_reviews_l30d",
+    "required": true}, {"type": "long", "name": "availability_eoy", "required": true},
+    {"type": "long", "name": "number_of_reviews_ly", "required": true}, {"type": "long",
+    "name": "estimated_occupancy_l365d", "required": true}, {"type": "double", "name":
+    "review_scores_rating", "required": false}, {"type": "double", "name": "review_scores_accuracy",
+    "required": false}, {"type": "double", "name": "review_scores_cleanliness", "required":
+    false}, {"type": "double", "name": "review_scores_checkin", "required": false},
+    {"type": "double", "name": "review_scores_communication", "required": false},
+    {"type": "double", "name": "review_scores_location", "required": false}, {"type":
+    "double", "name": "review_scores_value", "required": false}, {"type": "long",
+    "name": "calculated_host_listings_count", "required": true}, {"type": "long",
+    "name": "calculated_host_listings_count_entire_homes", "required": true}, {"type":
+    "long", "name": "calculated_host_listings_count_private_rooms", "required": true},
+    {"type": "long", "name": "calculated_host_listings_count_shared_rooms", "required":
+    true}, {"type": "double", "name": "reviews_per_month", "required": false}, {"type":
+    "string", "name": "property_type", "required": true}, {"type": "string", "name":
+    "bathrooms_text", "required": false}, {"type": "string", "name": "neighbourhood_cleansed",
+    "required": true}, {"type": "string", "name": "room_type", "required": true},
+    {"type": "string", "name": "last_scraped", "required": true}, {"type": "string",
+    "name": "calendar_last_scraped", "required": true}, {"type": "string", "name":
+    "host_has_profile_pic", "required": true}, {"type": "string", "name": "host_identity_verified",
+    "required": true}, {"type": "string", "name": "host_is_superhost", "required":
+    true}, {"type": "string", "name": "host_location", "required": false}, {"type":
+    "string", "name": "license", "required": false}, {"type": "string", "name": "price_quote_checkout_date",
+    "required": true}, {"type": "string", "name": "price_quote_checkin_date", "required":
+    true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-05 14:27:19.824337'
